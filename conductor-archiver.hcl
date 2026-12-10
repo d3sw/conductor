@@ -69,7 +69,7 @@ job "conductor-archiver" {
     vault {
       change_mode = "restart"
       env         = false
-      policies    = ["read-secrets"]
+      policies    = ["service/conductor"]
     }
 
     task "archiver" {

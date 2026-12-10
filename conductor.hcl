@@ -141,7 +141,7 @@ job "conductor" {
     vault {
       change_mode = "restart"
       env         = false
-      policies    = ["read-secrets"]
+      policies    = ["service/conductor"]
     }
 
     task "ui" {
@@ -236,7 +236,7 @@ job "conductor" {
     vault {
       change_mode = "restart"
       env         = false
-      policies    = ["read-secrets"]
+      policies    = ["service/conductor"]
     }
 
     service {
@@ -383,7 +383,7 @@ job "conductor" {
     vault {
       change_mode = "restart"
       env         = false
-      policies    = ["read-secrets"]
+      policies    = ["service/conductor"]
     }
 
     task "worker" {
